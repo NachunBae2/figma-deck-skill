@@ -11,4 +11,5 @@
 | `no Figma token` | Neither `FIGMA_TOKEN` nor `FIGMA_KEYCHAIN_SERVICE` set | See README → Setup |
 | `codex CLI not found` | Codex is optional | Install Codex for `codex-task.sh` / `review-logic.sh`; all other tools work without it |
 | `job name must be lowercase letters, digits and dashes` | Job names become folder names | Use names like `my-deck` |
+| `createPage` fails / cannot add a page | On the Figma Starter (free) plan a team file holds at most 3 pages (drafts are not limited) | Keep each source deck as one section on an existing page, or start the deck in a new file and merge it later |
 | Script error `Unexpected token` | Scripts are function bodies, not modules | No `import`/`export`; use `bin/check.sh` to parse them offline |

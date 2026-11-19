@@ -29,6 +29,18 @@ In practice: when a deck is requested, write stages 1–5 **as text (Markdown) f
 - Minimum type size 10pt (20px on a 16:9 1920px frame, 10px on an A4 595px frame). No body objects outside the margin guides.
 - Numbers carry period, denominator and unit; people and companies are called by name.
 
+### Structure and architecture slides
+Work maps, layer stacks and agent-layer diagrams are their own slide type. They explain how something works, so they keep the same format rules but swap the default accent (#2E5C7A) for one different accent colour, set in the theme.
+
+- **Base and colour.** Warm off-white background; text in black and grey steps; one accent (e.g. burnt orange), used only on the convergence point, key nodes and numbers.
+- **Header.** Title = one-line conclusion containing a number (e.g. "N tasks, one map"); one grey line below with the method and counts (targets → groups → placement). Page number "1 / 3" top right, small brand mark bottom right, "Source: …" line bottom left, symbol legend along the bottom.
+- **Work-map type.** Left column = organisation (departments/teams) → middle = task list grouped by category (count next to each category in the accent) → right = workflow swimlanes (one horizontal lane per segment, step nodes, decisions as diamonds). Thin curved connectors from tasks to steps; the number inside a node = number of tasks attached; node size = frequency.
+- **Layer-stack type.** Slanted planes stacked top to bottom: ① people and questions ② work or agents ③ data model (ontology) ④ sources, guidelines, models. Vertical lines trace how a question on top goes down to data and sources; mark the one point where several lines converge with a large accent circle.
+- **Agent-layer type.** Top row = human roles (owner, manager, customer) and what they exchange (← alert, ← approval). Each agent has a name + one status line (start date of operation, "runs after approval" / "runs automatically"); an orchestrator node on the left ties the plane together. Put one principle line next to the legend (e.g. human approval before automatic execution).
+- **Continuity.** Several slides tell one story (discovery → convergence point → operation); later slides refer back to earlier slide numbers ("links 1–5 from slide 2").
+- Thin lines, small and dense text with strict alignment. No decorative icons, no gradient backgrounds.
+- Structure slides: each description group must map 1:1 to an example column in the same order; no emphasis without a reason.
+
 ## 3. Review — format check and logic review
 Format rules are measured by a machine; logic is questioned by an independent reviewer who does not know how the deck was made. Passing the format check does not prove that the layout matches the relationship — check that separately.
 
@@ -82,3 +94,11 @@ Format of one chart:
 - **Cross-check "only" and "unique" claims.** If a title says "only X leaves a number", check the other columns of the table. In flow comparisons every row must end in the same final box wording.
 - **Recompute prices and ratios.** Check phrases like "list price A … (−N%)" by calculation.
 - **When reusing a figure, compare its labels with the body labels.**
+- **A number proves only the stage it counts.** Records created in a database do not prove that something is live or published; count items, postings and pages separately and keep the title's claim at the stage the number actually proves.
+
+## 7. Another build tool — template-based PPTX generators
+Some agent skills generate editable PPTX from a structured content pack, e.g. Dashi PPT Skill (https://github.com/chuspeeism/dashi-ppt-skill, AGPL-3.0; check its README for current features and install steps).
+
+Such a generator replaces only the **build** stage. Meeting room, goal & reader, ghost deck and box sketch stay the same and come first; the ghost-deck title sentence becomes the slide title, the one-line evidence becomes the summary, the box-sketch items become the slide items.
+
+Choose: when the client's own template (fonts, colours, layout) must be kept exactly → Figma with this toolkit; for a quick internal or generic editable PPTX → a generator. Its built-in layouts and default copy must still pass both reviews; replace any default text.

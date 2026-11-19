@@ -7,7 +7,7 @@ Make slide decks in Figma with Claude Code: Aside browser + Figma Plugin API + C
 ## What and why
 - **Decks stay in Figma.** Slides are built by cloning your existing template frames inside a Figma file, so your fonts, colours and layout are kept and people can keep editing the result.
 - **No plugin, no MCP server.** The Figma web editor exposes the Plugin API object `figma` to page scripts. `bin/figma-run.mjs` opens the file in the [Aside](#requirements) browser and runs a small script there — read, clone, edit text, swap images, export.
-- **A method, not just tools.** Two Claude Code skills: `deck-method` (plan titles before drawing, one conclusion per slide, chart choice, two kinds of review) and `figma-deck` (how to drive the tools).
+- **A method, not just tools.** Two Claude Code skills: `deck-method` (plan titles before drawing, one conclusion per slide, chart choice, structure/architecture slides (work map, layer stack, agent layers), two kinds of review) and `figma-deck` (how to drive the tools). Another build tool — template-based PPTX generators — can replace the build stage only.
 - **Two reviews.** A machine format check (`scripts/lint-format.js`: margins, <10pt text, off-theme colours, overlaps …) and an independent logic review (`bin/review-logic.sh` asks a fresh Codex session without the authoring context; without Codex, ask a person who did not make the deck).
 
 ## Requirements

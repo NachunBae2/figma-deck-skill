@@ -38,4 +38,5 @@ Toolkit location: the clone of this repository, referred to as `$FIGMA_DECK_HOME
 - Load before editing: `page.loadAsync()`, `figma.loadFontAsync(fontName)`. Pass images with `--asset`, never inline base64.
 - Scripts that write must wait 8–15 s at the end, or the last edits/images may not be saved (see `docs/plugin-api-tips.md`).
 - Numbers and promises come only from the brief; unknowns stay `[needs check]`.
+- If adding a page fails, the plan limits pages per file (Figma Starter: 3 pages per team file): keep each source deck as one section on an existing page, and start a new deck in a new file (merge finished decks later by hand).
 - Never print or commit the token. Never send mail or post anything from a job.
